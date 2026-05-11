@@ -1,0 +1,23 @@
+body { font-family:Arial; }
+
+.chatbox {
+  width:300px;
+  margin:auto;
+  border:1px solid #ccc;
+  padding:10px;
+}
+
+#messages {
+  height:200px;
+  overflow:auto;
+  border-bottom:1px solid #ccc;
+  margin-bottom:10px;
+}
+
+.msg {
+  padding:5px;
+  margin:5px;
+  background:#3498db;
+  color:white;
+  border-radius:5px;
+}
